@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="n2c_orange">#FF6B00</color>
+    <color name="n2c_orange_dark">#CC5500</color>
+    <color name="n2c_dark">#0D0D0D</color>
+    <color name="n2c_surface">#1A1A1A</color>
+    <color name="n2c_white">#FFFFFF</color>
+</resources>

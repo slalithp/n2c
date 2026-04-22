@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="120dp"
+    android:viewportWidth="240"
+    android:viewportHeight="120">
+
+    <!-- N letter -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M10,90 L10,30 L24,30 L50,68 L50,30 L64,30 L64,90 L50,90 L24,52 L24,90 Z" />
+
+    <!-- 2 -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M80,90 L80,78 C80,78 104,60 104,48 C104,43 100,40 96,40 C90,40 87,44 86,48 L76,45 C78,37 84,30 96,30 C107,30 114,37 114,48 C114,62 96,76 96,80 L114,80 L114,90 Z" />
+
+    <!-- C -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M140,60 C140,44 148,30 163,30 C171,30 177,33 181,39 L172,45 C170,42 167,40 163,40 C155,40 151,48 151,60 C151,72 155,80 163,80 C167,80 170,78 172,75 L181,81 C177,87 171,90 163,90 C148,90 140,76 140,60 Z" />
+
+    <!-- Tagline underline accent (rect converted to path) -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M10,98 L181,98 L181,101 L10,101 Z" />
+
+</vector>

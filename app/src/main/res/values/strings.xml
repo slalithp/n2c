@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">N2C Electronics</string>
+    <string name="splash_tagline">Simplified Device Access</string>
+
+    <!-- Wi-Fi screens -->
+    <string name="available_devices">Available Devices</string>
+    <string name="scanning">Scanning for devices…</string>
+    <string name="no_devices_found">No N2C devices found</string>
+    <string name="no_devices_subtitle">Make sure your device is powered on and within range.</string>
+    <string name="scan_again">Scan Again</string>
+    <string name="connecting_to">Connecting to %1$s</string>
+    <string name="connected">Connected</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="rescan">Rescan Devices</string>
+
+    <!-- Password dialog -->
+    <string name="enter_password">Enter Wi-Fi Password</string>
+    <string name="password_hint">Password</string>
+    <string name="connect">Connect</string>
+    <string name="cancel">Cancel</string>
+    <string name="password_required">Password required for %1$s</string>
+
+    <!-- WebView -->
+    <string name="device_interface">Device Interface</string>
+    <string name="loading_interface">Loading device interface…</string>
+    <string name="connection_lost">Connection to device lost</string>
+    <string name="retry">Retry</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">Permissions Required</string>
+    <string name="permissions_rationale">N2C requires location and nearby devices permissions to scan for and connect to N2C Electronics devices via Wi-Fi.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="permissions_denied">Permissions Denied</string>
+    <string name="permissions_denied_message">Please grant the required permissions in Settings to use this app.</string>
+    <string name="open_settings">Open Settings</string>
+
+    <!-- Wi-Fi prompt -->
+    <string name="wifi_disabled">Wi-Fi is Disabled</string>
+    <string name="wifi_disabled_message">Please enable Wi-Fi to scan for N2C devices.</string>
+    <string name="enable_wifi">Enable Wi-Fi</string>
+
+    <!-- Errors -->
+    <string name="connection_failed">Connection Failed</string>
+    <string name="connection_failed_message">Could not connect to %1$s. Please check the password and try again.</string>
+    <string name="try_again">Try Again</string>
+</resources>
